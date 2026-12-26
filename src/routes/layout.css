@@ -3,6 +3,11 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+html,
+body {
+	background-color: #0a0a0a; /* neutral-950 */
+}
+
 :root {
 	--bg: var(--color-white);
 	--surface: var(--color-neutral-50);

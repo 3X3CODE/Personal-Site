@@ -18,21 +18,21 @@
 
 <div
 		class="relative min-h-dvh w-full h-auto overflow-x-clip bg-neutral-950 text-neutral-100">
-	<div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+	<div class="pointer-events-none fixed inset-x-0 top-0 z-0 h-lvh transform-gpu overflow-hidden" aria-hidden="true">
 		<img
 				src="https://plus.unsplash.com/premium_photo-1674478876962-6703253531c4?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 				alt=""
-				class="h-full w-full scale-110 object-cover blur-lg"
+				class="h-full w-full scale-110 object-cover blur-lg saturate-150 brightness-110"
 		/>
 
-		<div class="absolute inset-0 bg-neutral-950/70"></div>
+		<div class="absolute inset-0 bg-neutral-950/25"></div>
 	</div>
 	<!--<BottomParticles count={50} minSize={1} maxSize={8} /> -->
-<div class="relative z-10 grid min-h-dvh w-full grid-cols-1 gap-6 text-neutral-100 antialiased bg-linear-to-b from-transparent via-neutral-950 via-80% to-neutral-950 lg:grid-cols-2">
+	<div class="relative z-10 grid min-h-dvh w-full grid-cols-1 gap-6 text-neutral-100 antialiased lg:grid-cols-2">
 	<div class="p-6 flex flex-col bg-white/12 backdrop-blur-lg backdrop-saturate-180 border border-white/35 rounded-2xl mx-4 lg:ml-6 lg:mr-0 my-2">
 		<!-- hero left -->
-		<p class="pl-1 font-mono">> exec.init();</p>
-		<p class="m-0 font-sans text-5xl sm:text-7xl lg:text-[90px] break-all min-w-0 leading-[1.2] tracking-tight">EXEC</p>
+		<p class="pl-1 font-mono text-neutral-950">> exec.init();</p>
+		<p class="m-0 font-sans text-5xl sm:text-7xl lg:text-[90px] break-all min-w-0 leading-[1.2] tracking-tight text-neutral-950">EXEC</p>
 		<p class="m-0 font-sans text-4xl sm:text-7xl lg:text-[90px] break-all min-w-0 leading-[1.2] tracking-tight bg-clip-text text-transparent bg-linear-to-r from-[#ffdefd] via-[#ddff00]  to-[#00484f]">FLITASHY</p>
 		<p class="pl-1 font-mono">> exec <span class="text-purple-200">--whoami</span></p>
 		<p class="pl-1 font-mono text-lime-300 mb-5">[*] A cool guy who makes cool projects.</p>
