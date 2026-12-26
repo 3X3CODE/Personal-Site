@@ -28,12 +28,12 @@
 		<div class="absolute inset-0 bg-neutral-950/70"></div>
 	</div>
 	<!--<BottomParticles count={50} minSize={1} maxSize={8} /> -->
-<div class="relative z-10 grid min-h-dvh w-full grid-cols-2 gap-6 text-neutral-100 antialiased bg-linear-to-b from-transparent via-neutral-950 via-80% to-neutral-950">
-	<div class="p-6 flex flex-col bg-white/12 backdrop-blur-lg backdrop-saturate-180 border border-white/35 rounded-2xl ml-6 my-2">
+<div class="relative z-10 grid min-h-dvh w-full grid-cols-1 gap-6 text-neutral-100 antialiased bg-linear-to-b from-transparent via-neutral-950 via-80% to-neutral-950 lg:grid-cols-2">
+	<div class="p-6 flex flex-col bg-white/12 backdrop-blur-lg backdrop-saturate-180 border border-white/35 rounded-2xl mx-4 lg:ml-6 lg:mr-0 my-2">
 		<!-- hero left -->
 		<p class="pl-1 font-mono">> exec.init();</p>
-		<p class="m-0 font-sans text-[90px] leading-[1.2] tracking-tight">EXEC</p>
-		<p class="m-0 font-sans text-[90px] leading-[1.2] tracking-tight bg-clip-text text-transparent bg-linear-to-r from-[#ffdefd] via-[#ddff00]  to-[#00484f]">FLITASHY</p>
+		<p class="m-0 font-sans text-5xl sm:text-7xl lg:text-[90px] break-all min-w-0 leading-[1.2] tracking-tight">EXEC</p>
+		<p class="m-0 font-sans text-4xl sm:text-7xl lg:text-[90px] break-all min-w-0 leading-[1.2] tracking-tight bg-clip-text text-transparent bg-linear-to-r from-[#ffdefd] via-[#ddff00]  to-[#00484f]">FLITASHY</p>
 		<p class="pl-1 font-mono">> exec <span class="text-purple-200">--whoami</span></p>
 		<p class="pl-1 font-mono text-lime-300 mb-5">[*] A cool guy who makes cool projects.</p>
 		<p class="pl-1 font-mono">> ls <span class="text-purple-200">--links</span></p>
@@ -48,22 +48,26 @@
 		<p class="pl-1 font-mono">> skills <span class="text-purple-200">--list</span></p>
 		<p class="pl-1 font-mono text-lime-300 mb-5">[*] C#, Svelte, TypeScript, TailwindCSS</p>
 		<p class="pl-1 font-mono mb-2">> learn <span class="text-purple-200">--more</span></p>
-		<div class="grid grid-cols-3 w-full gap-4 h-[50px]">
+		<div class="grid w-full grid-cols-1 gap-2 sm:grid-cols-3 sm:gap-4 h-auto min-h-[50px]">
 			<button class="rounded-xl border-2 bg-[#ffdefd] border-white text-md text-black">Programming</button>
 			<button class="rounded-xl border-2 bg-[#ddff00] border-white text-md text-black">Arting</button>
 			<button class="rounded-xl border-2 bg-[#00484f] border-white text-md text-black">Contact Me</button>
 		</div>
 	</div>
-	<div class="grid grid-rows-2 gap-4 px-6 py-2">
+	<div class="flex flex-col gap-4 px-4 py-2 lg:grid lg:grid-rows-2 lg:px-6">
 		<!-- hero right -->
-		<div class="bg-neutral-950/80 overflow-hidden rounded-[20px] border border-b-3 border-purple-600">
+		<div
+				class="min-w-0 overflow-hidden rounded-[20px] border border-b-3 border-purple-600"
+				style="background-color: rgba(10, 10, 10, 0.85);"
+		>
 			<!-- discord profile -->
-			<div class="relative h-30 w-full shrink-0 overflow-hidden border-b border-neutral-800 bg-neutral-950 p-2">
-				<div class="w-full h-full bg-linear-to-r from-black via-purple-600 to-purple-400 rounded rounded-lg border-2 border-purple-400"></div>
+			<div class="relative h-24 w-full shrink-0 overflow-hidden border-b border-neutral-800 bg-neutral-950 p-2 lg:h-28">
+				<div class="h-full w-full rounded-lg border-2 border-purple-400 bg-linear-to-r from-black via-purple-600 to-purple-400"></div>
 			</div>
-			<div class="relative flex h-full flex-col p-2">
+
+			<div class="relative flex h-full flex-col px-4 pb-3 pt-1 lg:px-3 lg:pb-2">
 				<div
-						class="absolute -top-15 left-10 z-20 h-30 w-30 shrink-0 overflow-hidden rounded-full border-6 border-neutral-950 outline-2 outline-purple-400 bg-neutral-800 shadow-2xl"
+						class="relative z-20 -mt-17 h-24 w-24 shrink-0 overflow-hidden rounded-full border-6 border-neutral-950 bg-neutral-800 shadow-2xl ring-2 ring-purple-400 lg:absolute lg:-top-14 lg:left-12 lg:mt-0 lg:h-30 lg:w-30"
 				>
 					{#if discord.avatarUrl}
 						<img
@@ -73,50 +77,65 @@
 						/>
 					{/if}
 				</div>
+
+				<!-- Name, username, and status row -->
 				<div
-						class="grid h-[40px] w-full grid-cols-[0.75fr_auto_1.25fr] items-center justify-center gap-4 pt-2"
+						class="mt-1.5 flex w-full min-w-0 flex-col gap-2 lg:mt-0 lg:grid lg:min-h-[40px] lg:grid-cols-[10.5rem_minmax(0,1fr)_auto] lg:items-center lg:gap-6 lg:pt-2"
 				>
-					<div aria-hidden="true"></div>
-					<div class="grid grid-cols-2 items-center gap-2">
+					<div class="hidden lg:block" aria-hidden="true"></div>
+
+					<div class="flex min-w-0 flex-wrap items-baseline gap-2.5 pl-1 lg:pl-2">
 						<h1
-								class="truncate text-xl leading-tight font-bold tracking-tight text-neutral-50 sm:text-2xl"
+								class="min-w-0 truncate text-xl leading-tight font-bold tracking-tight lg:text-2xl"
+								style="color-scheme: dark; color: #fafafa;"
 						>
 							{discord.displayName}
 						</h1>
-						<span class="font-mono text-xs text-neutral-400 sm:text-sm">{discord.username}</span>
+						<span
+								class="min-w-0 truncate font-mono text-xs lg:text-sm"
+								style="color-scheme: dark; color: #a3a3a3;"
+						>
+					{discord.username}
+				</span>
 					</div>
-					<div class="justify-self-end pr-2">
+
+					<div class="flex min-w-0 flex-wrap items-center gap-1.5 pl-1 lg:flex-nowrap lg:justify-self-end lg:pl-0 lg:pr-2">
 						{#if discord.statusText}
 							<div
-									class="inline-flex max-w-[200px] items-center gap-1.5 rounded-full border border-neutral-800 bg-neutral-950/60 px-2.5 py-1"
+									class="inline-flex max-w-full items-center gap-1.5 rounded-full border border-neutral-800 bg-neutral-950/60 px-2.5 py-1 lg:max-w-[180px]"
 							>
-								<span class="truncate font-mono text-xs text-neutral-300">
-									{discord.statusText}
-								</span>
+						<span class="truncate font-mono text-xs" style="color-scheme: dark; color: #d4d4d8;">
+							{discord.statusText}
+						</span>
 							</div>
 						{/if}
 						<div
-								class="inline-flex max-w-[200px] items-center gap-1.5 rounded-full border border-neutral-800 bg-neutral-950/60 px-2.5 py-1"
+								class="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-neutral-800 bg-neutral-950/60 px-2.5 py-1"
 						>
-							<span class="h-2.5 w-2.5 shrink-0 rounded-full" style:background-color={statusColor[discord.status]}></span>
-							<span class="truncate font-mono text-xs text-neutral-300">
-								{discord.status.toUpperCase()}
-							</span>
+					<span
+							class="h-2.5 w-2.5 shrink-0 rounded-full"
+							style:background-color={statusColor[discord.status]}
+					></span>
+							<span class="truncate font-mono text-xs" style="color-scheme: dark; color: #d4d4d8;">
+						{discord.status.toUpperCase()}
+					</span>
 						</div>
 					</div>
 				</div>
-				<div class="h-full w-full px-4 py-2">
-					<div class=" my-3 h-[2px] w-full bg-neutral-800"></div>
-					<div class="grid h-full w-full grid-cols-2 gap-4">
-						<div class="">
-							<h2>ABOUT ME</h2>
-							<p class="font-mono text-neutral-400">Programmer</p>
-							<p class="font-mono text-neutral-400">Artist</p>
-							<p class="font-mono text-neutral-400">Electronics Hobbyist</p>
+
+				<!-- Divider / About Me / Activity -->
+				<div class="w-full min-w-0 px-1 pt-1 lg:mt-3 lg:px-4 lg:pt-2">
+					<div class="my-1.5 h-[2px] w-full bg-neutral-800 lg:my-2"></div>
+					<div class="grid w-full grid-cols-2 gap-4">
+						<div class="min-w-0">
+							<h2 class="text-sm font-semibold lg:text-lg" style="color-scheme: dark; color: #fafafa;">ABOUT ME</h2>
+							<p class="font-mono text-sm" style="color-scheme: dark; color: #a3a3a3;">Programmer</p>
+							<p class="font-mono text-sm" style="color-scheme: dark; color: #a3a3a3;">Artist</p>
+							<p class="font-mono text-sm" style="color-scheme: dark; color: #a3a3a3;">Electronics Hobbyist</p>
 						</div>
-						<div class="">
-							<h2>ACTIVITY</h2>
-							<p class="font-mono text-neutral-400">Gazing upon the stars</p>
+						<div class="min-w-0">
+							<h2 class="text-sm font-semibold lg:text-lg" style="color-scheme: dark; color: #fafafa;">ACTIVITY</h2>
+							<p class="font-mono text-sm" style="color-scheme: dark; color: #a3a3a3;">Gazing upon the stars</p>
 						</div>
 					</div>
 				</div>
